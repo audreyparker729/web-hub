@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kynbot9.com/sitemap.xml

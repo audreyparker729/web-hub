@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180">
+<rect width="640" height="180" rx="12" fill="#360509"/>
+<path d="M142 45C230 45 182 90 264 90M142 135C230 135 182 90 264 90M376 90C450 90 410 45 486 45M376 90C450 90 410 135 486 135" stroke="#fd8671" stroke-width="3" fill="none"/>
+<circle cx="320" cy="90" r="56" fill="#cd1719"/>
+<g fill="white" font-family="Georgia,serif" font-size="25" text-anchor="middle"><text x="84" y="52">Spend</text><text x="84" y="142">Orders</text><text x="320" y="98">Match</text><text x="554" y="52">Channels</text><text x="554" y="142">Cohorts</text></g></svg>

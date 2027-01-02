@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marketing Attribution & ROI Analytics | Bexafunnel</title><meta name="description" content="Compare return on ad spend, acquisition costs and customer value by channel. Explore Bexafunnel analytics and plan your next marketing budget."><link rel="canonical" href="https://bexafunnelai.com/">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="./_assets/styles.css"><script defer src="./_assets/app.js"></script><script defer src="./_assets/crypto-pay.js"></script>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a href="./"><img src="./_assets/brand-logo.svg" width="181" height="38" alt="Bexafunnel"></a>
+<nav id="menu"><a href="platform.html">Platform</a><a href="./#explorer">Attribution explorer</a><a href="./#calculator">ROI calculator</a><a href="./#pricing">Pricing</a><a href="about.html">About</a></nav>
+<button class="cta demo">Book a demo <span>↗</span></button><button id="hamburger" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">☰</button></div></header>
+<main id="main">
+<a class="notice" href="platform.html#cohorts"><b>NEW</b> Compare customer cohorts by acquisition channel <span>→</span></a>
+<section class="hero"><div class="wrap split">
+<div class="intro"><div class="label">Marketing intelligence</div>
+<h1>See where your<br>marketing <em>pays off.</em></h1>
+<p>Connect ad spend to revenue, compare acquisition costs, and see which channels bring customers back.</p>
+<div class="actions"><button class="cta demo">Book a demo <span>↗</span></button><a class="more" href="platform.html">Explore platform →</a></div>
+<img class="range" alt="" src="./_assets/range.svg"></div>
+<article id="explorer" aria-label="Interactive attribution example">
+<div class="row"><h2>Channel attribution</h2><small class="sample">Sample data</small></div>
+<div class="tabs" role="group" aria-label="Channel"><button aria-pressed="true">All channels</button><button>Paid search</button><button>Social</button><button>Email</button></div>
+<div id="metrics" aria-live="polite"></div>
+<div class="row chartTitle"><strong>Attributed revenue</strong><div class="switch"><button aria-label="Line chart" aria-pressed="true"><svg viewBox="0 0 20 20"><path d="M2 16L8 9L12 12L18 4"/></svg></button><button aria-label="Bar chart"><svg viewBox="0 0 20 20"><path stroke-width="3" d="M4 17V9M10 17V3M16 17V6"/></svg></button></div></div>
+<div id="chart"></div>
+<table><thead><tr><th>Acquisition cohort</th><th>Customers</th><th>90d retention</th></tr></thead><tbody></tbody></table>
+</article></div></section>
+<section class="strip"><div class="wrap"><div class="label">Platform overview</div><h2>Follow the money past the first click.</h2>
+<div class="columns"><article><b>01 / Attribution</b><h3>Trace each sale</h3><p>Match orders to campaign clicks and count each order once, even when two platforms claim it.</p><a href="platform.html#orders">How matching works →</a></article>
+<article><b>02 / Retention</b><h3>Find repeat buyers</h3><p>Group buyers by first purchase month. Compare how often they return over the same 90 days.</p><a href="platform.html#cohorts">Explore cohorts →</a></article>
+<article><b>03 / Planning</b><h3>Set spending limits</h3><p>Use your actual margins to find the return you need before increasing a campaign budget.</p><a href="#calculator">Model your budget →</a></article></div></div></section>
+<section id="calculator"><div class="wrap split"><div><div class="label">ROI calculator</div><h2>What could your next campaign earn?</h2><p>Use a channel’s sample return or enter your own. The estimate deducts ad spend from gross profit and excludes fixed costs.</p>
+<label for="budget" class="row">Monthly ad spend <output id="money"></output></label><input id="budget" type="range" min="1000" max="100000" step="500" value="20000">
+<div class="actions"><label>Expected ROAS (×)<input id="roas" type="number" min="0" max="100" step="any" value="4.8"></label><label>Gross margin (%)<input type="number" id="margin" min="0" max="100" value="60" step="any"></label></div></div>
+<div class="results" aria-live="polite"><div class="label">Estimated monthly profit</div><output id="profit"></output><p class="row">Attributed revenue <strong id="sales"></strong></p><p class="row">Return on investment <strong id="roi"></strong></p><p class="row">Break-even ROAS <strong id="even"></strong></p></div></div></section>
+<section id="pricing" class="wrap"><div class="label">Pricing</div><div class="row"><h2>Choose your plan</h2><div class="switch"><button aria-pressed="true">Monthly</button><button>Annual · save 20%</button></div></div>
+<div class="columns"><article><h3>Starter</h3><div class="price" data-price="75">$75</div><small>per month · billed monthly</small><p>One store and three channels. Includes order matching and weekly reports for two people.</p><button class="demo more">Discuss Starter ↗</button></article><article><h3>Growth</h3><div class="price" data-price="175">$175</div><small>per month · billed monthly</small><p>Five stores and ten channels. Adds cohort analysis and shared budget scenarios for ten people.</p><button class="demo more">Discuss Growth ↗</button></article><article><h3>Scale</h3><div class="price" data-price="450">$450</div><small>per month · billed monthly</small><p>Twenty stores, unlimited seats and daily data exports. Includes a dedicated onboarding review.</p><button class="demo more">Discuss Scale ↗</button></article></div></section>
+<section id="faq" class="wrap"><h2>Common questions</h2><div><details><summary>Which channel gets credit for a sale?</summary><p>The last recorded non-direct click in the 30 days before purchase gets credit. Orders without a matching click stay unassigned.</p></details><details><summary>Can I use the explorer with my own data?</summary><p>This public explorer uses illustrative data. In a workspace, start with dated campaign costs and orders that include campaign references.</p></details><details><summary>How is lifetime value different from ROAS?</summary><p>LTV estimates revenue per customer across their relationship with you. ROAS divides attributed revenue for a period by advertising spend for that period.</p></details><details><summary>What happens when I request a demo?</summary><p>Send your request from your email app. We’ll reply to arrange a walkthrough focused on your channels and reporting questions.</p></details></div></section></main>
+<footer><div class="wrap"><div class="foot"><div><a href="./"><img src="./_assets/brand-logo.svg" width="177" height="37" alt="Bexafunnel"></a><p>Marketing analytics for growth teams.</p></div>
+<div><strong>Product</strong><a href="platform.html">Platform</a><a href="./#explorer">Channel attribution</a><a href="./#calculator">Budget planner</a></div>
+<div><strong>Resources</strong><a href="./#pricing">Pricing</a><a href="./#faq">FAQs</a><button class="demo">Request a demo ↗</button></div>
+<div><strong>Company</strong><a href="about.html">About Bexafunnel</a><a href="privacy.html">Privacy notice</a><a href="mailto:hello@bexafunnelai.com">Contact us ↗</a></div></div>
+<small>© 2027 Bexafunnel · bexafunnelai.com</small></div></footer>
+<dialog aria-labelledby="modal-title"><button id="close" aria-label="Close dialog">×</button><div class="label">Talk to Bexafunnel</div><h2 id="modal-title">Book a demo</h2>
+<form><label>Your name<input name="person" required maxlength="80" pattern=".*\S.*" autocomplete="name"></label>
+<label>Work email<input type="email" name="email" required autocomplete="email" maxlength="160" pattern=".+@.+\..+"></label>
+<label>Company<input required name="company" pattern=".*\S.*" autocomplete="organization" maxlength="100"></label>
+<label>What would you like to explore?<select name="topic"><option>Channel attribution</option><option>Customer cohorts</option><option>Budget planning</option><option>Plans and pricing</option></select></label>
+<p>Review your request here, then send it through your email app. <a href="privacy.html">Privacy notice</a></p><button class="cta">Review request →</button></form>
+<div id="review" hidden><p></p><a class="cta">Open email app ↗</a><button id="edit">Edit details</button><p>Send the draft to hello@bexafunnelai.com to complete your request.</p></div></dialog></body></html>
